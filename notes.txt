@@ -1,0 +1,5 @@
+Project: fuzzy-rotary-phone
+
+No goal until I decide what I want to do.
+
+Languages: JavaScript, TypeScript, React, Python
